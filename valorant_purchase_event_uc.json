@@ -1,0 +1,972 @@
+[
+    {
+        "item_name": "Gekko",
+        "item_type": "Item",
+        "purchase_date": "2023-07-31 05:19:20.918635",
+        "spent_currency_amount": 1,
+        "spent_currency_name": "Character Recruitment Token",
+        "transaction_id": "cdf7b436-2f61-11ee-bb8c-e7d9d7d1b4e2",
+        "transaction_source": "Agent Store",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Yoru",
+        "item_type": "Item",
+        "purchase_date": "2023-09-07 20:09:13.782758",
+        "spent_currency_amount": 1,
+        "spent_currency_name": "Character Recruitment Token",
+        "transaction_id": "6a4ab2da-4dba-11ee-a9c7-7eca7775a11e",
+        "transaction_source": "Agent Store",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Blackthorn Card",
+        "item_type": "Item",
+        "purchase_date": "2026-03-21 14:48:04.162339",
+        "spent_currency_amount": 375,
+        "spent_currency_name": "VALORANT Points",
+        "transaction_id": "f738aebc-2534-11f1-8192-422912df7e09",
+        "transaction_source": "Bundle Individual",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "CatalogEntry_b52ac5b4-4ba8-6b8c-26e7-658513a7654a",
+        "item_type": "Item",
+        "purchase_date": "2026-10-17 14:29:37.345",
+        "spent_currency_amount": 2500,
+        "spent_currency_name": "Kingdom Credits",
+        "transaction_id": "2e320d09-ca37-11f1-aa5e-0123456789ab",
+        "transaction_source": "Agentboardstatmodules",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "CatalogEntry_1e7f62aa-40d8-d4b7-3c89-a4a0d7b2c298",
+        "item_type": "Item",
+        "purchase_date": "2026-10-17 14:29:31.868",
+        "spent_currency_amount": 5000,
+        "spent_currency_name": "Kingdom Credits",
+        "transaction_id": "2aee05b3-ca37-11f1-95b9-0123456789ab",
+        "transaction_source": "Agentmasterycatchphrases",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Assorted BP Items",
+        "item_type": "BP Bundle",
+        "purchase_date": "2024-08-30 09:18:15.187",
+        "spent_currency_amount": 1000,
+        "spent_currency_name": "VALORANT Points",
+        "transaction_id": "c94d0560-66b0-11ef-b952-9997fb0c532f",
+        "transaction_source": "Ep9 Act2 Battle Pass Unlock",
+        "transaction_type": "Unlock"
+    },
+    {
+        "item_name": "Recon Balisong Level 2\r\n(Variant 2 Blue Camo)",
+        "item_type": "Item",
+        "purchase_date": "2024-08-23 11:50:21.888664",
+        "spent_currency_amount": 15,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "e07beba2-6145-11ef-87cd-580d3106d5dc",
+        "transaction_source": "Item Variant Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Neo Frontier Sheriff Level 4\n(Variant 2 Silver)",
+        "item_type": "Item",
+        "purchase_date": "2024-08-18 06:25:49.626944",
+        "spent_currency_amount": 15,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "b60c8d56-5d2a-11ef-a40b-8aea7d36ba70",
+        "transaction_source": "Item Variant Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Champions 2024 Blade Level 2",
+        "item_type": "Item",
+        "purchase_date": "2024-08-02 04:10:18.920594",
+        "spent_currency_amount": 10,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "212a08af-5085-11ef-839e-67e77ac82b68",
+        "transaction_source": "Item Level Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Champions 2024 Phantom Level 2",
+        "item_type": "Item",
+        "purchase_date": "2024-08-02 04:09:43.482365",
+        "spent_currency_amount": 10,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "0c08cbab-5085-11ef-9383-8770270cbfd5",
+        "transaction_source": "Item Level Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Champions 2024 Phantom Level 3\nInspect your Phantom inside the Finisher to trigger the Champion's pose",
+        "item_type": "Item",
+        "purchase_date": "2024-08-02 04:09:45.600898",
+        "spent_currency_amount": 10,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "0d4c47e8-5085-11ef-a81d-8977545a0d82",
+        "transaction_source": "Item Level Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Champions 2024 Blade Level 3\nAura is active only when player has the most kills in the game",
+        "item_type": "Item",
+        "purchase_date": "2024-08-02 04:10:21.184118",
+        "spent_currency_amount": 10,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "228245f0-5085-11ef-9b1b-bb4b10d5ca84",
+        "transaction_source": "Item Level Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Champions 2024 Bundle",
+        "item_type": "Bundle",
+        "purchase_date": "2024-08-02 04:09:16.6639",
+        "spent_currency_amount": 6167,
+        "spent_currency_name": "VALORANT Points",
+        "transaction_id": "fc0cd814-5084-11ef-a47a-c94c89e52586",
+        "transaction_source": "Bundle",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Assorted BP Items",
+        "item_type": "BP Bundle",
+        "purchase_date": "2024-08-02 04:09:28.986",
+        "spent_currency_amount": 1000,
+        "spent_currency_name": "VALORANT Points",
+        "transaction_id": "0343eb84-5085-11ef-b963-41b787018e56",
+        "transaction_source": "Ep9 Act1 Battle Pass Unlock",
+        "transaction_type": "Unlock"
+    },
+    {
+        "item_name": "Champions 2024 Phantom Level 4\nAura is active only when player has the most kills in the game",
+        "item_type": "Item",
+        "purchase_date": "2024-08-02 04:09:47.628532",
+        "spent_currency_amount": 10,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "0e82a50e-5085-11ef-839e-67e77ac82b68",
+        "transaction_source": "Item Level Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Kuronami no Yaiba Level 2\n(Variant 2 White)",
+        "item_type": "Item",
+        "purchase_date": "2024-08-12 06:00:32.955162",
+        "spent_currency_amount": 15,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "2f8ff726-5870-11ef-b3c2-9670ff6ce6f7",
+        "transaction_source": "Item Variant Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Kuronami Vandal Level 4\n(Variant 2 White)",
+        "item_type": "Item",
+        "purchase_date": "2024-08-07 03:18:06.82854",
+        "spent_currency_amount": 15,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "aa5b526c-546b-11ef-a0e9-1be5d84436b5",
+        "transaction_source": "Item Variant Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Prelude to Chaos Vandal Level 4\n(Variant 3 Blue)",
+        "item_type": "Item",
+        "purchase_date": "2025-01-06 13:35:09.577828",
+        "spent_currency_amount": 15,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "0c6bbbbe-cc33-11ef-a52a-574e5d3466bb",
+        "transaction_source": "Item Variant Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Overlay Dagger\n(Variant 2 Pink)",
+        "item_type": "Item",
+        "purchase_date": "2025-06-26 11:22:15.709326",
+        "spent_currency_amount": 15,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "d0425eac-527f-11f0-bf74-af6befb7a5c8",
+        "transaction_source": "Item Variant Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Kuronami Vandal Level 4\n(Variant 1 Purple)",
+        "item_type": "Item",
+        "purchase_date": "2025-06-07 14:21:24.214648",
+        "spent_currency_amount": 15,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "b104fa8c-43aa-11f0-ba5b-0b1334516fc5",
+        "transaction_source": "Item Variant Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Neo Frontier Sheriff Level 4\n(Variant 1 Gold)",
+        "item_type": "Item",
+        "purchase_date": "2025-12-06 02:34:24.483343",
+        "spent_currency_amount": 15,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "1412827b-d24c-11f0-b024-2678875f0c34",
+        "transaction_source": "Item Variant Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Prime Vandal Level 5 \r\n(Variant 1 Orange)",
+        "item_type": "Item",
+        "purchase_date": "2025-12-02 15:16:46.400748",
+        "spent_currency_amount": 15,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "eaba22d3-cf91-11f0-b5e8-3750838b9733",
+        "transaction_source": "Item Variant Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Heartstopper Ghost\n(Variant 2 Blue)",
+        "item_type": "Item",
+        "purchase_date": "2026-01-16 14:28:13.311089",
+        "spent_currency_amount": 15,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "96fa79d1-f2e7-11f0-b732-62b6c52e18ff",
+        "transaction_source": "Item Variant Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Interhelm Classic\n(Variant 1 Blue)",
+        "item_type": "Item",
+        "purchase_date": "2025-10-13 10:56:28.466875",
+        "spent_currency_amount": 15,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "450f07d7-a823-11f0-a7ab-f38274b002fc",
+        "transaction_source": "Item Variant Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Reaver Operator Level 4\r\n(Variant 3 White)",
+        "item_type": "Item",
+        "purchase_date": "2024-04-26 07:46:21.35691",
+        "spent_currency_amount": 15,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "12e46367-03a1-11ef-9bca-e1ef75277739",
+        "transaction_source": "Item Variant Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Reaver Operator",
+        "item_type": "Item",
+        "purchase_date": "2024-04-13 07:51:09.631519",
+        "spent_currency_amount": 1775,
+        "spent_currency_name": "VALORANT Points",
+        "transaction_id": "9759ac65-f96a-11ee-8ede-d5a5570a88ae",
+        "transaction_source": "Rotation",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Reaver Operator Level 4",
+        "item_type": "Item",
+        "purchase_date": "2024-04-13 07:51:34.232657",
+        "spent_currency_amount": 10,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "a6035579-f96a-11ee-a8cd-50de38c4b343",
+        "transaction_source": "Item Level Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Reaver Operator Level 3",
+        "item_type": "Item",
+        "purchase_date": "2024-04-13 07:51:30.44115",
+        "spent_currency_amount": 10,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "a3bfa738-f96a-11ee-9159-e82758c91ef1",
+        "transaction_source": "Item Level Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Recon Balisong",
+        "item_type": "Item",
+        "purchase_date": "2024-04-13 07:46:12.043038",
+        "spent_currency_amount": 3550,
+        "spent_currency_name": "VALORANT Points",
+        "transaction_id": "e5f8e477-f969-11ee-a8cd-50de38c4b343",
+        "transaction_source": "Rotation",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Recon Balisong Level 2",
+        "item_type": "Item",
+        "purchase_date": "2024-04-13 07:46:31.749076",
+        "spent_currency_amount": 10,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "f1b81760-f969-11ee-83a7-aa1acf94bfd7",
+        "transaction_source": "Item Level Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Reaver Operator Level 2",
+        "item_type": "Item",
+        "purchase_date": "2024-04-13 07:51:26.459692",
+        "spent_currency_amount": 10,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "a1608160-f96a-11ee-af4c-dedb98013a35",
+        "transaction_source": "Item Level Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Recon Balisong Level 2\r\n(Variant 1 Red Camo)",
+        "item_type": "Item",
+        "purchase_date": "2024-04-13 07:46:33.879905",
+        "spent_currency_amount": 15,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "f2fccc8e-f969-11ee-8966-203a8ae71174",
+        "transaction_source": "Item Variant Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "MEOW Bundle",
+        "item_type": "Bundle",
+        "purchase_date": "2024-10-16 11:59:07.261748",
+        "spent_currency_amount": 1145,
+        "spent_currency_name": "VALORANT Points",
+        "transaction_id": "0bf15a40-8bb6-11ef-b414-773b1534494f",
+        "transaction_source": "Bundle",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Reaver Vandal Level 4\r\n(Variant 2 Black)",
+        "item_type": "Item",
+        "purchase_date": "2025-04-26 01:11:50.55381",
+        "spent_currency_amount": 15,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "6ec4eee4-223b-11f0-ba00-c1e3e37a6b3b",
+        "transaction_source": "Item Variant Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Reaver Vandal Level 2",
+        "item_type": "Item",
+        "purchase_date": "2025-04-26 01:11:40.153458",
+        "spent_currency_amount": 10,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "6891dd19-223b-11f0-b7f4-f89a0175f4df",
+        "transaction_source": "Item Level Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Reaver Vandal Level 4\r\n(Variant 3 White)",
+        "item_type": "Item",
+        "purchase_date": "2025-04-26 01:11:46.33533",
+        "spent_currency_amount": 15,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "6c419f5e-223b-11f0-ba00-c1e3e37a6b3b",
+        "transaction_source": "Item Variant Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Reaver Vandal Level 3",
+        "item_type": "Item",
+        "purchase_date": "2025-04-26 01:11:42.164568",
+        "spent_currency_amount": 10,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "69c61770-223b-11f0-b049-f5426c0075f9",
+        "transaction_source": "Item Level Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Reaver Vandal",
+        "item_type": "Item",
+        "purchase_date": "2025-04-26 01:11:29.343815",
+        "spent_currency_amount": 1261,
+        "spent_currency_name": "VALORANT Points",
+        "transaction_id": "62208ad3-223b-11f0-a904-cbcadd79e485",
+        "transaction_source": "Bonus Shop",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Reaver Vandal Level 4",
+        "item_type": "Item",
+        "purchase_date": "2025-04-26 01:11:44.127511",
+        "spent_currency_amount": 10,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "6aefcaec-223b-11f0-99ad-77bb06bf0d51",
+        "transaction_source": "Item Level Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Xenohunter Knife",
+        "item_type": "Item",
+        "purchase_date": "2025-08-01 20:15:14.705194",
+        "spent_currency_amount": 3550,
+        "spent_currency_name": "VALORANT Points",
+        "transaction_id": "3c19fb1d-6f14-11f0-9076-4d18a90e6d20",
+        "transaction_source": "1",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Xenohunter Knife Level 2",
+        "item_type": "Item",
+        "purchase_date": "2025-08-01 20:15:39.476592",
+        "spent_currency_amount": 10,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "4adcab7a-6f14-11f0-94fa-ad3065f45186",
+        "transaction_source": "8",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "v3",
+        "item_type": "Item",
+        "purchase_date": "2024-01-31 06:16:31.233287",
+        "spent_currency_amount": 15,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "469ad83d-c000-11ee-8c9a-50a0d064a503",
+        "transaction_source": "Item Variant Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "",
+        "item_type": "Item",
+        "purchase_date": "2024-01-31 06:16:10.237251",
+        "spent_currency_amount": 10,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "3a167fa3-c000-11ee-9322-5f9061a44c05",
+        "transaction_source": "Item Level Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "",
+        "item_type": "Item",
+        "purchase_date": "2024-01-31 06:16:13.828042",
+        "spent_currency_amount": 10,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "3c3a70f6-c000-11ee-be37-31c161b04deb",
+        "transaction_source": "Item Level Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "",
+        "item_type": "Item",
+        "purchase_date": "2024-01-31 06:16:16.529912",
+        "spent_currency_amount": 10,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "3dd77fd9-c000-11ee-8c9a-50a0d064a503",
+        "transaction_source": "Item Level Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Kuronami Vandal Level 4\n(Variant 3 Black)",
+        "item_type": "Item",
+        "purchase_date": "2024-01-28 14:23:40.818052",
+        "spent_currency_amount": 15,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "d58d3f76-bde8-11ee-93e5-2574d4b249e0",
+        "transaction_source": "Item Variant Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Kuronami no Yaiba Level 2\n(Variant 1 Purple)",
+        "item_type": "Item",
+        "purchase_date": "2024-01-28 14:29:57.254246",
+        "spent_currency_amount": 15,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "b5ecd1fa-bde9-11ee-a7ef-b01e2fe4e745",
+        "transaction_source": "Item Variant Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Kuronami Vandal Level 3",
+        "item_type": "Item",
+        "purchase_date": "2024-01-28 14:21:32.720919",
+        "spent_currency_amount": 10,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "893331bf-bde8-11ee-93e5-2574d4b249e0",
+        "transaction_source": "Item Level Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Assorted BP Items",
+        "item_type": "BP Bundle",
+        "purchase_date": "2024-01-28 14:22:58.29",
+        "spent_currency_amount": 1000,
+        "spent_currency_name": "VALORANT Points",
+        "transaction_id": "bc10e46a-bde8-11ee-a7ef-b01e2fe4e745",
+        "transaction_source": "Ep8 Act1 Battle Pass Unlock",
+        "transaction_type": "Unlock"
+    },
+    {
+        "item_name": "Kuronami Spectre Level 4",
+        "item_type": "Item",
+        "purchase_date": "2024-01-28 14:26:25.689306",
+        "spent_currency_amount": 10,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "37d2b78c-bde9-11ee-93e5-2574d4b249e0",
+        "transaction_source": "Item Level Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Kuronami Bundle",
+        "item_type": "Bundle",
+        "purchase_date": "2024-01-28 14:20:32.08567",
+        "spent_currency_amount": 9500,
+        "spent_currency_name": "VALORANT Points",
+        "transaction_id": "650f06e3-bde8-11ee-a495-2da26e7eac88",
+        "transaction_source": "Bundle",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Kuronami Spectre Level 3",
+        "item_type": "Item",
+        "purchase_date": "2024-01-28 14:26:06.38791",
+        "spent_currency_amount": 10,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "2c51775c-bde9-11ee-a495-2da26e7eac88",
+        "transaction_source": "Item Level Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Kuronami Spectre Level 2",
+        "item_type": "Item",
+        "purchase_date": "2024-01-28 14:26:02.863486",
+        "spent_currency_amount": 10,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "2a385b77-bde9-11ee-aaef-512600159197",
+        "transaction_source": "Item Level Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Kuronami Vandal Level 4",
+        "item_type": "Item",
+        "purchase_date": "2024-01-28 14:21:38.793929",
+        "spent_currency_amount": 10,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "8cd2036c-bde8-11ee-b20d-c2fcdc2c6f9f",
+        "transaction_source": "Item Level Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Kuronami Vandal Level 2",
+        "item_type": "Item",
+        "purchase_date": "2024-01-28 14:21:12.746426",
+        "spent_currency_amount": 10,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "7d4b19dd-bde8-11ee-afcd-2577d1e0a6a6",
+        "transaction_source": "Item Level Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Kuronami no Yaiba Level 2 - During inspect animation, inspect again to spin faster",
+        "item_type": "Item",
+        "purchase_date": "2024-01-28 14:29:54.491276",
+        "spent_currency_amount": 10,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "b4460017-bde9-11ee-b20d-c2fcdc2c6f9f",
+        "transaction_source": "Item Level Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Kuronami Spectre Level 4\n(Variant 3 Black)",
+        "item_type": "Item",
+        "purchase_date": "2024-01-28 14:26:30.231876",
+        "spent_currency_amount": 15,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "3a881360-bde9-11ee-9edb-c569bf6b0449",
+        "transaction_source": "Item Variant Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "",
+        "item_type": "Item",
+        "purchase_date": "2024-01-29 07:30:08.947908",
+        "spent_currency_amount": 10,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "3af03dc3-be78-11ee-a1e8-a7ab705263a1",
+        "transaction_source": "Item Level Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "",
+        "item_type": "Item",
+        "purchase_date": "2024-01-29 07:30:11.650816",
+        "spent_currency_amount": 10,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "3c8d9ae6-be78-11ee-8f8e-fae0fad8e911",
+        "transaction_source": "Item Level Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Cap? No Cap? Spray",
+        "item_type": "Item",
+        "purchase_date": "2026-11-20 16:49:18.773622",
+        "spent_currency_amount": 6000,
+        "spent_currency_name": "Kingdom Credits",
+        "transaction_id": "54069a60-e502-11f1-8159-43d258d60936",
+        "transaction_source": "Accessory",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Assorted BP Items",
+        "item_type": "BP Bundle",
+        "purchase_date": "2024-03-06 08:20:25.173",
+        "spent_currency_amount": 1000,
+        "spent_currency_name": "VALORANT Points",
+        "transaction_id": "61ed16ad-db92-11ee-a7df-d56d43cd057e",
+        "transaction_source": "Ep8 Act2 Battle Pass Unlock",
+        "transaction_type": "Unlock"
+    },
+    {
+        "item_name": "Prelude to Chaos Vandal Level 4",
+        "item_type": "Item",
+        "purchase_date": "2024-03-06 09:11:45.342395",
+        "spent_currency_amount": 10,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "8df5cef4-db99-11ee-8498-cb87decab2af",
+        "transaction_source": "Item Level Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Retrowave Operator\r\n(Variant 3 Violet)",
+        "item_type": "Item",
+        "purchase_date": "2024-03-10 12:31:59.0701",
+        "spent_currency_amount": 15,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "3059c3dd-deda-11ee-bee1-cf2ea2da7ca7",
+        "transaction_source": "Item Variant Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Retrowave Bucky\r\n(Variant 3 Violet)",
+        "item_type": "Item",
+        "purchase_date": "2024-03-08 08:31:59.652007",
+        "spent_currency_amount": 15,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "54cd72a5-dd26-11ee-a7df-d56d43cd057e",
+        "transaction_source": "Item Variant Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Kuronami Sheriff Level 4\n(Variant 3 Black)",
+        "item_type": "Item",
+        "purchase_date": "2024-03-13 13:16:03.487936",
+        "spent_currency_amount": 15,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "d7c954d5-e13b-11ee-b8d5-4d04fca467ac",
+        "transaction_source": "Item Variant Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Kuronami Sheriff Level 4",
+        "item_type": "Item",
+        "purchase_date": "2024-03-13 13:15:56.114916",
+        "spent_currency_amount": 10,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "d3636377-e13b-11ee-bb4f-6c0f907cef07",
+        "transaction_source": "Item Level Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Prelude to Chaos Vandal Level 3",
+        "item_type": "Item",
+        "purchase_date": "2024-03-03 12:31:19.726603",
+        "spent_currency_amount": 10,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "f001a37f-d959-11ee-b5ca-f0d0d30c746c",
+        "transaction_source": "Item Level Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Prelude to Chaos Vandal Level 2",
+        "item_type": "Item",
+        "purchase_date": "2024-03-03 12:31:15.459252",
+        "spent_currency_amount": 10,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "ed7701c3-d959-11ee-a7df-d56d43cd057e",
+        "transaction_source": "Item Level Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Prelude to Chaos Vandal",
+        "item_type": "Item",
+        "purchase_date": "2024-03-03 12:30:55.266147",
+        "spent_currency_amount": 2175,
+        "spent_currency_name": "VALORANT Points",
+        "transaction_id": "e16da518-d959-11ee-b5ca-f0d0d30c746c",
+        "transaction_source": "Rotation",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Reaver Operator Level 4\r\n(Variant 2 Black)",
+        "item_type": "Item",
+        "purchase_date": "2025-02-11 11:00:27.692433",
+        "spent_currency_amount": 15,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "66dc8cd3-e867-11ef-b98d-2975930fe2f4",
+        "transaction_source": "Item Variant Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "XERØFANG Vandal Level 4 \n(Variant 3 Silver)",
+        "item_type": "Item",
+        "purchase_date": "2025-02-14 17:02:03.991757",
+        "spent_currency_amount": 15,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "6a17b3c8-eaf5-11ef-9c58-e1d77b0feb81",
+        "transaction_source": "Item Variant Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Neo Frontier Sheriff Level 4\n(Variant 3 Copper)",
+        "item_type": "Item",
+        "purchase_date": "2024-02-16 06:59:08.666787",
+        "spent_currency_amount": 15,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "e18fffb1-cc98-11ee-a755-9ecc7f781fb3",
+        "transaction_source": "Item Variant Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Neo Frontier Sheriff",
+        "item_type": "Item",
+        "purchase_date": "2024-02-15 14:31:38.581467",
+        "spent_currency_amount": 2175,
+        "spent_currency_name": "VALORANT Points",
+        "transaction_id": "edc2aa06-cc0e-11ee-b90a-e3ff9a89b765",
+        "transaction_source": "Rotation",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Neo Frontier Sheriff Level 2",
+        "item_type": "Item",
+        "purchase_date": "2024-02-15 14:31:49.514039",
+        "spent_currency_amount": 10,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "f4467270-cc0e-11ee-839c-718048c25347",
+        "transaction_source": "Item Level Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Neo Frontier Sheriff Level 4",
+        "item_type": "Item",
+        "purchase_date": "2024-02-15 14:32:04.869616",
+        "spent_currency_amount": 10,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "fd6d481c-cc0e-11ee-8359-45ef7805117f",
+        "transaction_source": "Item Level Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Neo Frontier Sheriff Level 3",
+        "item_type": "Item",
+        "purchase_date": "2024-02-15 14:31:58.050674",
+        "spent_currency_amount": 10,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "f95d173d-cc0e-11ee-839c-718048c25347",
+        "transaction_source": "Item Level Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "v2",
+        "item_type": "Item",
+        "purchase_date": "2024-02-09 08:16:10.620634",
+        "spent_currency_amount": 15,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "7b921cdd-c723-11ee-849f-a97293171f9d",
+        "transaction_source": "Item Variant Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Gaia's Vengeance Bucky Level 4 ",
+        "item_type": "Item",
+        "purchase_date": "2024-09-14 17:35:21.716331",
+        "spent_currency_amount": 10,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "b7a13554-72bf-11ef-8e9f-962d11ac8204",
+        "transaction_source": "Item Level Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Gaia's Vengeance Bucky",
+        "item_type": "Item",
+        "purchase_date": "2024-09-14 17:35:06.944443",
+        "spent_currency_amount": 1775,
+        "spent_currency_name": "VALORANT Points",
+        "transaction_id": "aed4db7c-72bf-11ef-97cd-8f3dc4d23684",
+        "transaction_source": "Rotation",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Gaia's Vengeance Bucky Level 2",
+        "item_type": "Item",
+        "purchase_date": "2024-09-14 17:35:15.78091",
+        "spent_currency_amount": 10,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "b4179914-72bf-11ef-8e9f-962d11ac8204",
+        "transaction_source": "Item Level Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Gaia's Vengeance Bucky Level 4\n(Variant 1 Blue)",
+        "item_type": "Item",
+        "purchase_date": "2024-09-14 18:04:37.30128",
+        "spent_currency_amount": 15,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "ce0b22f3-72c3-11ef-9961-38c297136b37",
+        "transaction_source": "Item Variant Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Gaia's Vengeance Bucky Level 3",
+        "item_type": "Item",
+        "purchase_date": "2024-09-14 17:35:18.717569",
+        "spent_currency_amount": 10,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "b5d8f81a-72bf-11ef-9200-640532082177",
+        "transaction_source": "Item Level Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "XERØFANG Vandal Level 4\n(Variant 1 Black)",
+        "item_type": "Item",
+        "purchase_date": "2024-09-28 20:51:28.179803",
+        "spent_currency_amount": 15,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "6ec7274e-7ddb-11ef-bcb7-95fc8a08b367",
+        "transaction_source": "Item Variant Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Prime Vandal Level 3",
+        "item_type": "Item",
+        "purchase_date": "2024-09-28 20:50:44.587035",
+        "spent_currency_amount": 10,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "54cb63d7-7ddb-11ef-83bb-60dd3f801d17",
+        "transaction_source": "Item Level Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "XERØFANG Vandal Level 3",
+        "item_type": "Item",
+        "purchase_date": "2024-09-28 20:51:22.726089",
+        "spent_currency_amount": 10,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "6b871767-7ddb-11ef-9b35-359ba1d82a7e",
+        "transaction_source": "Item Level Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "XERØFANG Vandal Level 4",
+        "item_type": "Item",
+        "purchase_date": "2024-09-28 20:51:24.685246",
+        "spent_currency_amount": 10,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "6cb229e6-7ddb-11ef-83bb-60dd3f801d17",
+        "transaction_source": "Item Level Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Prime Vandal Level 4\r\n(Variant 2 Blue)",
+        "item_type": "Item",
+        "purchase_date": "2024-09-29 08:09:37.000636",
+        "spent_currency_amount": 15,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "2b3326ad-7e3a-11ef-8bd5-049717ac0e4c",
+        "transaction_source": "Item Variant Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Prime Vandal Level 4\r\n(Variant 3 Yellow)",
+        "item_type": "Item",
+        "purchase_date": "2024-09-28 20:51:13.940982",
+        "spent_currency_amount": 15,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "66496393-7ddb-11ef-8bd5-049717ac0e4c",
+        "transaction_source": "Item Variant Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "XERØFANG Vandal Level 2",
+        "item_type": "Item",
+        "purchase_date": "2024-09-28 20:51:20.244132",
+        "spent_currency_amount": 10,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "6a0b25c6-7ddb-11ef-9827-5fb860f62ad2",
+        "transaction_source": "Item Level Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Prime Vandal Level 4",
+        "item_type": "Item",
+        "purchase_date": "2024-09-28 20:50:46.494695",
+        "spent_currency_amount": 10,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "55eeaeaa-7ddb-11ef-9b35-359ba1d82a7e",
+        "transaction_source": "Item Level Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "XERØFANG Vandal ",
+        "item_type": "Item",
+        "purchase_date": "2024-09-28 20:50:22.828452",
+        "spent_currency_amount": 1012,
+        "spent_currency_name": "VALORANT Points",
+        "transaction_id": "47d1b4dd-7ddb-11ef-9827-5fb860f62ad2",
+        "transaction_source": "Bonus Shop",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Overlay Dagger\n(Variant 3 Grey)",
+        "item_type": "Item",
+        "purchase_date": "2024-09-22 09:46:24.286735",
+        "spent_currency_amount": 15,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "87b8935d-78c7-11ef-9186-874775945571",
+        "transaction_source": "Item Variant Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Overlay Dagger\n(Variant 1 Black)",
+        "item_type": "Item",
+        "purchase_date": "2024-09-22 11:59:31.970974",
+        "spent_currency_amount": 15,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "20c130d5-78da-11ef-97cd-8f3dc4d23684",
+        "transaction_source": "Item Variant Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Prime Vandal Level 2",
+        "item_type": "Item",
+        "purchase_date": "2024-09-28 20:50:42.554411",
+        "spent_currency_amount": 10,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "539554d5-7ddb-11ef-83bb-60dd3f801d17",
+        "transaction_source": "Item Level Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Prime Vandal",
+        "item_type": "Item",
+        "purchase_date": "2024-09-28 20:50:16.046075",
+        "spent_currency_amount": 1775,
+        "spent_currency_name": "VALORANT Points",
+        "transaction_id": "43c728e5-7ddb-11ef-a29d-a0e3b058a3e2",
+        "transaction_source": "Rotation",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Prelude to Chaos Vandal Level 4\n(Variant 1 Green)",
+        "item_type": "Item",
+        "purchase_date": "2024-07-12 12:03:59.230091",
+        "spent_currency_amount": 15,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "d24ffb40-4046-11ef-8f75-7350397ea532",
+        "transaction_source": "Item Variant Upgrade",
+        "transaction_type": "Purchase"
+    },
+    {
+        "item_name": "Kuronami Sheriff Level 4\n(Variant 2 White)",
+        "item_type": "Item",
+        "purchase_date": "2024-07-12 12:04:46.414724",
+        "spent_currency_amount": 15,
+        "spent_currency_name": "Radianite Points",
+        "transaction_id": "ee6ffe9d-4046-11ef-abf3-72c873206278",
+        "transaction_source": "Item Variant Upgrade",
+        "transaction_type": "Purchase"
+    }
+]
