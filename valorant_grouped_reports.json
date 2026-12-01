@@ -1,0 +1,17 @@
+{
+    "reports_made": {
+        "CHEATING": 17,
+        "COMMS_ABUSE_TEXT": 5,
+        "RANK_MANIPULATION": 2,
+        "SABOTAGING_TEAM": 8
+    },
+    "reports_received": {
+        "AFK": 1,
+        "CHEATING": 2,
+        "COMMS_ABUSE_TEXT": 3,
+        "COMMS_ABUSE_VOICE": 4,
+        "INAPPROPRIATE_TEAM_NAME": 2,
+        "RANK_MANIPULATION": 1,
+        "SABOTAGING_TEAM": 3
+    }
+}
