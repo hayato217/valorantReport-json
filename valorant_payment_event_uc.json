@@ -1,0 +1,156 @@
+[
+    {
+        "country_code": "JP",
+        "currency_code": "JPY",
+        "game_currency_granted": 2150,
+        "game_currency_type": "VP",
+        "payment_method": "softbank-creditcard",
+        "payment_time_utc": "2024-09-28 20:49:30",
+        "player_facing_purchase_id": "AA4WC2SDAW3M",
+        "real_currency_paid_x100": 244000,
+        "recipient_id": null
+    },
+    {
+        "country_code": "JP",
+        "currency_code": "JPY",
+        "game_currency_granted": 1150,
+        "game_currency_type": "VP",
+        "payment_method": "softbank-creditcard",
+        "payment_time_utc": "2024-09-28 20:50:11",
+        "player_facing_purchase_id": "AA47W0C5JM98",
+        "real_currency_paid_x100": 134000,
+        "recipient_id": null
+    },
+    {
+        "country_code": "JP",
+        "currency_code": "JPY",
+        "game_currency_granted": 10500,
+        "game_currency_type": "VP",
+        "payment_method": "softbank-creditcard",
+        "payment_time_utc": "2024-01-28 14:17:27",
+        "player_facing_purchase_id": "AA4EK8UUS71N",
+        "real_currency_paid_x100": 1100000,
+        "recipient_id": null
+    },
+    {
+        "country_code": "JP",
+        "currency_code": "JPY",
+        "game_currency_granted": 1150,
+        "game_currency_type": "VP",
+        "payment_method": "softbank-creditcard",
+        "payment_time_utc": "2024-01-28 14:18:37",
+        "player_facing_purchase_id": "AA45WW3QE9VV",
+        "real_currency_paid_x100": 134000,
+        "recipient_id": null
+    },
+    {
+        "country_code": "JP",
+        "currency_code": "JPY",
+        "game_currency_granted": 1150,
+        "game_currency_type": "VP",
+        "payment_method": "softbank-mobile",
+        "payment_time_utc": "2024-02-15 14:31:17",
+        "player_facing_purchase_id": "AA4VECVXAEUS",
+        "real_currency_paid_x100": 134000,
+        "recipient_id": null
+    },
+    {
+        "country_code": "JP",
+        "currency_code": "JPY",
+        "game_currency_granted": 500,
+        "game_currency_type": "VP",
+        "payment_method": "softbank-creditcard",
+        "payment_time_utc": "2024-10-16 11:58:45",
+        "player_facing_purchase_id": "AA4K3RLS88F5",
+        "real_currency_paid_x100": 61000,
+        "recipient_id": null
+    },
+    {
+        "country_code": "JP",
+        "currency_code": "JPY",
+        "game_currency_granted": 5500,
+        "game_currency_type": "VP",
+        "payment_method": "softbank-prepaidcard",
+        "payment_time_utc": "2024-04-13 07:45:21",
+        "player_facing_purchase_id": "AA4TVS2USMXN",
+        "real_currency_paid_x100": 598000,
+        "recipient_id": null
+    },
+    {
+        "country_code": "JP",
+        "currency_code": "JPY",
+        "game_currency_granted": 2150,
+        "game_currency_type": "VP",
+        "payment_method": "softbank-creditcard",
+        "payment_time_utc": "2024-03-03 12:30:11",
+        "player_facing_purchase_id": "AA445992DZPV",
+        "real_currency_paid_x100": 244000,
+        "recipient_id": null
+    },
+    {
+        "country_code": "JP",
+        "currency_code": "JPY",
+        "game_currency_granted": 1150,
+        "game_currency_type": "VP",
+        "payment_method": "softbank-mobile",
+        "payment_time_utc": "2024-03-06 08:20:15",
+        "player_facing_purchase_id": "AA4Y571RE348",
+        "real_currency_paid_x100": 134000,
+        "recipient_id": null
+    },
+    {
+        "country_code": "JP",
+        "currency_code": "JPY",
+        "game_currency_granted": 1150,
+        "game_currency_type": "VP",
+        "payment_method": "softbank-prepaidcard",
+        "payment_time_utc": "2025-04-26 01:10:59",
+        "player_facing_purchase_id": "AA597R7V7ARK",
+        "real_currency_paid_x100": 134000,
+        "recipient_id": null
+    },
+    {
+        "country_code": "JP",
+        "currency_code": "JPY",
+        "game_currency_granted": 4400,
+        "game_currency_type": "VP",
+        "payment_method": "softbank-creditcard",
+        "payment_time_utc": "2025-08-01 20:14:05",
+        "player_facing_purchase_id": "AA5S1TPF7KE3",
+        "real_currency_paid_x100": 490000,
+        "recipient_id": null
+    },
+    {
+        "country_code": "JP",
+        "currency_code": "JPY",
+        "game_currency_granted": 2150,
+        "game_currency_type": "VP",
+        "payment_method": "softbank-prepaidcard",
+        "payment_time_utc": "2024-08-30 09:17:57",
+        "player_facing_purchase_id": "AA4P6TRA6B8J",
+        "real_currency_paid_x100": 244000,
+        "recipient_id": null
+    },
+    {
+        "country_code": "JP",
+        "currency_code": "JPY",
+        "game_currency_granted": 5500,
+        "game_currency_type": "VP",
+        "payment_method": "softbank-creditcard",
+        "payment_time_utc": "2024-08-02 04:07:41",
+        "player_facing_purchase_id": "AA4RNRDU7LKT",
+        "real_currency_paid_x100": 598000,
+        "recipient_id": null
+    },
+    {
+        "country_code": "JP",
+        "currency_code": "JPY",
+        "game_currency_granted": 2150,
+        "game_currency_type": "VP",
+        "payment_method": "softbank-creditcard",
+        "payment_time_utc": "2024-08-02 04:08:33",
+        "player_facing_purchase_id": "AA4EBA55LJQD",
+        "real_currency_paid_x100": 244000,
+        "recipient_id": null
+    }
+]
